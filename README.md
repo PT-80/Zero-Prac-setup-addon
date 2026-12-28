@@ -12,7 +12,7 @@ Instructions:
 - click "start zero sign" to begin the zero
 - if it doesn't work retry a few times and then give up cuz idk
 
-Disclamiors
+Disclaimers:
 - Not my map just added a some janky commands all credits goes to Mescht and Co.
 - be carful when looking at/editing the tp commands you might get soft locked
 - no 1/8 setups yet (I forgot they existed)
